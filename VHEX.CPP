@@ -309,7 +309,8 @@ bool VHex::findHex(const String &toFind, unsigned int start) {
   String j; j.resize(toFindHex.length());
   int l;
   for (int i = start; i < text.length(); i++) {
-    for (int k = i,l=0; k < text.length() && l<j.length(); k++,l++) {
+    l =0;
+    for (int k = i; k < text.length() && l<j.length(); k++,l++) {
       j[l]=text[k];
     }
     if (l==j.length()) {

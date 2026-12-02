@@ -1,6 +1,6 @@
 #include "c_mnubar.hpp"
 #include "blit.hpp"
-#include "constants.hpp"
+#include "constant.hpp"
 #include "colors.hpp"
 #include "input.hpp"
 #include "util.hpp"

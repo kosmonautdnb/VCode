@@ -3,7 +3,7 @@
 
 #include "vbase.hpp"
 #include "string.hpp"
-#include "constants.hpp"
+#include "constant.hpp"
 #include "input.hpp"
 #include "blit.hpp"
 #include "vga.hpp"

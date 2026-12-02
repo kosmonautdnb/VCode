@@ -1,5 +1,5 @@
 #include "colors.hpp"
-#include "constants.hpp"
+#include "constant.hpp"
 #include "input.hpp"
 #include <i86.h>
 #include <conio.h>
